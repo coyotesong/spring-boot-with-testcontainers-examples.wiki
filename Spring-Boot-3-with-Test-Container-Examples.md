@@ -4,7 +4,7 @@ This project has working examples of using Test Containers within the Spring Boo
 
 - [Javadoc consumes Markdown Format (in source code)]
 - [Running JavaDoc with Java 18+]
-- [Running Errorprone]
+- [Running errorprone](running-errorprone.md)
 
 
 # External sites
