@@ -2,7 +2,7 @@ This project has working examples of using Test Containers within the Spring Boo
 
 ## Useful Maven snippets
 
-- [Javadoc consumes Markdown Format (in source code)]
+- [Javadoc consumes Markdown Format](Javadoc-Consumes-Markdown) (in source code)]
 - [Running JavaDoc with Java 18+]
 - [Running errorprone](running-errorprone)
 
